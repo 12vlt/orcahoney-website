@@ -369,7 +369,7 @@ section {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 32px;
+  gap: 10px;
   margin-bottom: 24px;
   padding-bottom: 24px;
   border-bottom: 1px solid rgba(250, 246, 239, 0.22);
@@ -380,7 +380,7 @@ section {
   align-items: center;
   justify-content: center;
   color: var(--cream);
-  opacity: 0.82;
+  opacity: 0.75;
   transition: color 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
 }
 
@@ -393,8 +393,8 @@ section {
 }
 
 .footer-social svg {
-  width: 25px;
-  height: 25px;
+  width: 24px;
+  height: 24px;
   fill: currentColor;
   display: block;
 }
